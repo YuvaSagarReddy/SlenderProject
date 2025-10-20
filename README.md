@@ -1,6 +1,6 @@
 # SlenderBulletsV2
 
-A Unity-based survival horror game inspired by Slender Man, featuring a first-person perspective with flashlight mechanics, enemy AI, and collectible pages.
+A Unity-based survival horror game inspired by Slender Man, featuring a first-person perspective with flashlight mechanics, enemy AI, and collectible pages. Created for a group class project. 
 
 ## 🎮 Game Overview
 
